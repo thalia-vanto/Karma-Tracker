@@ -1,0 +1,148 @@
+.tasks-page {
+    width: min(1000px, 90%);
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    color: #594252;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 34px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.page-heading > p:last-child {
+    color: #947f8b;
+    font-size: 14px;
+}
+
+.task-form-card,
+.task-list-section {
+    background-color: #ffffff;
+    border: 1px solid #f0e7e9;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.task-form-card h2,
+.task-list-section h2 {
+    color: #60495a;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    margin-top: 0;
+}
+
+.task-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-form-card label {
+    color: #695464;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.task-form-card input,
+.task-form-card textarea,
+.task-form-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #eadde3;
+    border-radius: 9px;
+    background: #fffdfd;
+    color: #493843;
+    font: inherit;
+    margin-bottom: 10px;
+}
+
+.task-form-card textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.task-form-actions,
+.task-item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.task-form-actions button,
+.task-item-actions button {
+    border: none;
+    border-radius: 9px;
+    padding: 10px 17px;
+    background: #9a647c;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+}
+
+.task-form-actions button:hover,
+.task-item-actions button:hover {
+    background: #805068;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    background: #fff9fb;
+    border: 1px solid #f1e5e9;
+    border-radius: 12px;
+}
+
+.task-item-details h3 {
+    color: #695464;
+    margin: 0 0 7px;
+}
+
+.task-item-details p {
+    color: #947f8b;
+    font-size: 13px;
+}
+
+.points-positive {
+    color: #568d70;
+    font-weight: 700;
+}
+
+.points-negative {
+    color: #a37d9c;
+    font-weight: 700;
+}
+
+.error-message {
+    color: #b44252;
+}
+
+.success-message {
+    color: #568d70;
+}
+
+@media (max-width: 650px) {
+    .task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-heading h1 {
+        font-size: 28px;
+    }
+}

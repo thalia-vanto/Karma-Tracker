@@ -1,0 +1,242 @@
+
+.rewards-page {
+    min-height: 100vh;
+    padding: 40px 7%;
+    color: #493843;
+}
+
+.rewards-header {
+    margin-bottom: 30px;
+}
+
+.rewards-header h1 {
+    margin: 8px 0;
+    font-size: 2.2rem;
+}
+
+.rewards-header > p:last-child {
+    color: #806b78;
+}
+
+.rewards-eyebrow {
+    color: #9a647c;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.rewards-balance {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f8e7ed, #f4dce6);
+}
+
+.rewards-balance p {
+    color: #806b78;
+    font-weight: 600;
+}
+
+.rewards-balance h2 {
+    margin: 8px 0 0;
+    color: #87516b;
+    font-size: 2rem;
+}
+
+.rewards-balance span {
+    font-size: 3rem;
+}
+
+.reward-form-section,
+.available-rewards {
+    padding: 28px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 5px 18px rgba(73, 56, 67, 0.06);
+}
+
+.reward-form-section h2,
+.rewards-section-heading h2 {
+    margin-top: 0;
+}
+
+.reward-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.reward-form label {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.reward-form input,
+.reward-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e8d6df;
+    border-radius: 10px;
+    background: #fffdfd;
+    color: #493843;
+    font: inherit;
+}
+
+.reward-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.reward-form input:focus,
+.reward-form textarea:focus {
+    outline: 2px solid #d9a9bd;
+    border-color: #9a647c;
+}
+
+.reward-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.reward-form-actions button,
+.reward-item-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reward-form-actions button {
+    background: #9a647c;
+    color: white;
+}
+
+.reward-form-actions button:disabled,
+.reward-item-actions button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.reward-form-actions .cancel-button {
+    background: #eee5e9;
+    color: #493843;
+}
+
+.rewards-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rewards-section-heading span {
+    font-size: 1.8rem;
+}
+
+.rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.reward-item {
+    padding: 22px;
+    border: 1px solid #f0e2e8;
+    border-radius: 16px;
+    background: #fffafc;
+}
+
+.reward-item-icon {
+    font-size: 1.8rem;
+}
+
+.reward-item h3 {
+    margin: 12px 0 8px;
+}
+
+.reward-item p {
+    min-height: 42px;
+    color: #806b78;
+    line-height: 1.5;
+}
+
+.reward-item > strong {
+    display: block;
+    margin: 15px 0;
+    color: #87516b;
+}
+
+.reward-item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.reward-item-actions button {
+    font-size: 0.85rem;
+}
+
+.redeem-button {
+    background: #9a647c;
+    color: white;
+}
+
+.edit-button {
+    background: #f3e6ec;
+    color: #70465a;
+}
+
+.delete-button {
+    background: #f8e5e5;
+    color: #a34350;
+}
+
+.rewards-empty {
+    padding: 25px 0;
+    color: #806b78;
+    text-align: center;
+}
+
+.rewards-error,
+.rewards-message {
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.rewards-error {
+    background: #fbe9e9;
+    color: #a34350;
+}
+
+.rewards-message {
+    background: #eaf4ec;
+    color: #477454;
+}
+
+@media (max-width: 650px) {
+    .rewards-page {
+        padding: 25px 5%;
+    }
+
+    .rewards-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .reward-form-section,
+    .available-rewards {
+        padding: 20px;
+    }
+
+    .rewards-balance h2 {
+        font-size: 1.7rem;
+    }
+}
